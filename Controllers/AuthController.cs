@@ -31,6 +31,7 @@ namespace MentalHealth_.Controllers
                 mensagem = "Login realizado com sucesso!",
                 usuarioId = usuario.Id,
                 apelido = usuario.Apelido,
+                fotoPerfil = usuario.FotoPerfil,
                 proximaTela = "../telaNome/index.html"
             });
         }
